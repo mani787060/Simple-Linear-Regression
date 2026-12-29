@@ -282,15 +282,6 @@ By analyzing CGPA and placement package values, it demonstrates how a supervised
 
 The project builds a foundation for understanding more advanced regression algorithms and predictive modeling techniques.
 
-## 👨‍💻 Author
-
-**Mani Ratan**
-
-B.Tech | Computer Science and Engineering (AI & Data Science)
-
-- GitHub: [mani787060](https://github.com/mani787060)
-- LinkedIn: [Mani Ratan](https://linkedin.com/in/mani-ratan-159963289)
-
 ---
 
-⭐ If you find this project useful, consider giving the repository a star!
+⭐ If you find this project useful, consider giving the repository a star.
