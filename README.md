@@ -1,6 +1,6 @@
 # Simple Linear Regression | Predicting Placement Packages Using CGPA
 
-## 📌 Project Overview
+## Project Overview
 
 This project demonstrates the implementation of **Simple Linear Regression**, a fundamental supervised machine learning algorithm used to predict continuous numerical values.
 
@@ -10,7 +10,7 @@ By using CGPA as the independent variable and placement package as the dependent
 
 It covers the core regression workflow, including data exploration, visualization, model training, prediction, and performance evaluation using standard regression metrics.
 
-## 🎯 Project Objectives
+## Project Objectives
 
 - Understand the fundamentals of Simple Linear Regression.
 - Identify relationships between independent and dependent variables.
@@ -21,7 +21,7 @@ It covers the core regression workflow, including data exploration, visualizatio
 - Generate predictions using unseen test data.
 - Evaluate model performance using regression metrics.
 
-## 📂 Dataset Information
+## Dataset Information
 
 **Dataset:** `cgpa_placement.csv`
 
@@ -36,7 +36,7 @@ The model uses CGPA to estimate the expected placement package.
 
 **Note:** The actual dataset size, column names, units, and preprocessing requirements should be verified from the CSV file.
 
-## 🧠 Machine Learning Concepts Covered
+## Machine Learning Concepts Covered
 
 ### 1. Supervised Learning
 
@@ -86,7 +86,7 @@ The Ordinary Least Squares objective is:
 \min_{m,c} \sum_{i=1}^{n}(y_i-(mx_i+c))^2
 \]
 
-## ⚙️ Project Workflow
+## Project Workflow
 
 The project follows a standard machine learning regression pipeline.
 
@@ -147,7 +147,7 @@ Evaluate the model using standard regression metrics:
 - Mean Absolute Error (MAE)
 - Mean Squared Error (MSE)
 
-## 📊 Model Evaluation Metrics
+## Model Evaluation Metrics
 
 ### 1. R² Score — Coefficient of Determination
 
@@ -181,7 +181,7 @@ MSE penalizes larger prediction errors more heavily because the errors are squar
 
 **Important:** MAE and MSE are expressed in the target variable's units and squared units, respectively. Their interpretation depends on the package units used in the dataset.
 
-## 🔍 Key Observations
+## Key Observations
 
 The project is designed to demonstrate the following concepts:
 
@@ -193,7 +193,7 @@ The project is designed to demonstrate the following concepts:
 
 The actual strength of the relationship and model performance should be interpreted using the notebook's computed results rather than assumed in advance.
 
-## 🛠️ Technologies and Libraries Used
+## Technologies and Libraries Used
 
 | Technology | Purpose |
 |---|---|
@@ -204,7 +204,7 @@ The actual strength of the relationship and model performance should be interpre
 | Seaborn | Statistical visualization |
 | Scikit-Learn | Model training, prediction, and evaluation |
 
-## 💻 Installation and Setup
+## Installation and Setup
 
 ### 1. Clone the Repository
 
@@ -234,7 +234,7 @@ python Simple-Linear-Regression.py
 
 If the project is organized as a Jupyter Notebook, open it using Jupyter Notebook or JupyterLab instead.
 
-## 📁 Project Structure
+## Project Structure
 
 The repository may follow a structure similar to:
 
@@ -248,7 +248,7 @@ Simple-Linear-Regression/
 
 Adjust the filenames and structure to match the actual repository contents.
 
-## ⚖️ Advantages of Simple Linear Regression
+## Advantages of Simple Linear Regression
 
 - Easy to understand and implement.
 - Computationally efficient for small datasets.
@@ -256,7 +256,7 @@ Adjust the filenames and structure to match the actual repository contents.
 - Helps understand the fundamentals of regression.
 - Serves as a foundation for multiple linear and advanced regression techniques.
 
-## ⚠️ Limitations
+## Limitations
 
 - Assumes a linear relationship between the independent and dependent variables.
 - Uses only one independent feature.
@@ -265,7 +265,7 @@ Adjust the filenames and structure to match the actual repository contents.
 - Does not establish that CGPA causes a higher placement package.
 - Predictions outside the observed CGPA range may be unreliable.
 
-## 🚀 Possible Future Improvements
+## Possible Future Improvements
 
 - Compare the model with Multiple Linear Regression.
 - Analyze residuals to check regression assumptions.
@@ -274,7 +274,7 @@ Adjust the filenames and structure to match the actual repository contents.
 - Compare actual and predicted values through additional visualizations.
 - Explore additional placement-related features if suitable data becomes available.
 
-## 🏁 Conclusion
+## Conclusion
 
 This project provides a practical introduction to **Simple Linear Regression** through a student placement prediction problem.
 
